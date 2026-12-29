@@ -1,0 +1,51 @@
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+
+# --- Python bytecode / build artifacts ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Secrets (API keys, tokens) ---
+.env
+.env.*
+!.env.example
+
+# --- Model weights and checkpoints (large binaries) ---
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.h5
+*.onnx
+
+# --- Large datasets ---
+# Small text datasets (e.g. names.txt, tinyshakespeare) are fine to commit.
+# Put big downloads in a data/raw/ folder so they stay out of the repo.
+data/raw/
+*.zip
+*.tar.gz
+*.npy
+*.npz
+*.pkl
+
+# --- Experiment tracking / logs ---
+wandb/
+runs/
+lightning_logs/
+mlruns/
+
+# --- Editor / OS files ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
